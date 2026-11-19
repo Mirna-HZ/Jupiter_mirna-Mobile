@@ -118,6 +118,14 @@
                     app:layout_columnWeight="1"
                     app:layout_gravity="fill_horizontal" />
 
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnToEleventh"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Pertemuan 11"
+                    app:layout_columnWeight="1"
+                    app:layout_gravity="fill_horizontal" />
+
             </androidx.gridlayout.widget.GridLayout>
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
@@ -128,9 +136,9 @@
         android:layout_width="308dp"
         android:layout_height="52dp"
         android:layout_marginBottom="40dp"
-        android:backgroundTint="@color/amber"
+        android:backgroundTint="@color/jupiter_karat"
         android:text="Logout"
-        android:textColor="@color/teks_gelap"
+        android:textColor="@color/white"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />

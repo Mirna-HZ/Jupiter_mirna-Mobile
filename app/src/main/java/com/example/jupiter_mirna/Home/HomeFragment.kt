@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
 import com.example.jupiter_mirna.Home.pertemuan3.ThirdActivity
 import com.example.jupiter_mirna.Home.pertemuan_10.TenthActivity
+import com.example.jupiter_mirna.Home.pertemuan_11.EleventhActivity
 import com.example.jupiter_mirna.Home.pertemuan_4.FourthActivity
 import com.example.jupiter_mirna.Home.pertemuan_5.FifthActivity
 import com.example.jupiter_mirna.Home.pertemuan_7.SeventhActivity
@@ -57,6 +58,10 @@ class HomeFragment : Fragment() {
 
         binding.btnToTenth.setOnClickListener {
             startActivity(Intent(requireContext(), TenthActivity::class.java))
+        }
+
+        binding.btnToEleventh.setOnClickListener {
+            startActivity(Intent(requireContext(), EleventhActivity::class.java))
         }
 
         val sharedPref = requireContext().getSharedPreferences("user_pref", MODE_PRIVATE)

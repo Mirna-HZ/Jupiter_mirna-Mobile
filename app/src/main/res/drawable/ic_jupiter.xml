@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo planet Jupiter: bulat dengan pita awan dan bintik merah besar -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <group>
+        <clip-path android:pathData="M4,50 A46,46 0 1,1 96,50 A46,46 0 1,1 4,50 Z" />
+
+        <!-- Warna dasar planet -->
+        <path
+            android:fillColor="@color/jupiter_krem"
+            android:pathData="M0,0 L100,0 L100,100 L0,100 Z" />
+
+        <!-- Pita awan -->
+        <path
+            android:fillColor="@color/jupiter_pasir"
+            android:pathData="M0,10 Q50,6 100,10 L100,20 Q50,24 0,20 Z" />
+        <path
+            android:fillColor="@color/jupiter_oranye"
+            android:pathData="M0,26 Q50,22 100,26 L100,36 Q50,40 0,36 Z" />
+        <path
+            android:fillColor="@color/jupiter_coklat"
+            android:pathData="M0,42 Q50,38 100,42 L100,48 Q50,52 0,48 Z" />
+        <path
+            android:fillColor="@color/jupiter_oranye"
+            android:pathData="M0,56 Q50,52 100,56 L100,70 Q50,74 0,70 Z" />
+        <path
+            android:fillColor="@color/jupiter_pasir"
+            android:pathData="M0,78 Q50,74 100,78 L100,86 Q50,90 0,86 Z" />
+
+        <!-- Bintik merah besar -->
+        <path
+            android:fillColor="@color/jupiter_karat"
+            android:pathData="M56,63 A10,6 0 1,1 76,63 A10,6 0 1,1 56,63 Z" />
+    </group>
+
+    <!-- Garis tepi planet -->
+    <path
+        android:strokeColor="@color/jupiter_coklat"
+        android:strokeWidth="2"
+        android:pathData="M4,50 A46,46 0 1,1 96,50 A46,46 0 1,1 4,50 Z" />
+
+</vector>

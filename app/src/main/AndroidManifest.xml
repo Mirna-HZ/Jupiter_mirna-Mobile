@@ -77,9 +77,17 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
-        <!-- Pertemuan 10 -->
+        <!-- Pertemuan 10 dan 11 -->
         <activity
             android:name=".Home.pertemuan_10.TenthActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Home.pertemuan_11.EleventhActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Message.tutorial.TutorialMessageActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

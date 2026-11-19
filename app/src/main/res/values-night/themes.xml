@@ -1,7 +1,17 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.Jupiter_mirna" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <!-- Mode gelap tetap memakai warna tema planet Jupiter -->
+        <item name="colorPrimary">@color/jupiter_coklat</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/jupiter_pasir</item>
+        <item name="colorOnPrimaryContainer">@color/jupiter_coklat_tua</item>
+        <item name="colorSecondary">@color/jupiter_karat</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/jupiter_pasir</item>
+        <item name="colorOnSecondaryContainer">@color/jupiter_coklat_tua</item>
+        <item name="android:colorBackground">@color/jupiter_krem</item>
+        <item name="colorSurface">@color/jupiter_krem</item>
+        <item name="colorOnSurface">@color/jupiter_coklat_tua</item>
     </style>
 </resources>

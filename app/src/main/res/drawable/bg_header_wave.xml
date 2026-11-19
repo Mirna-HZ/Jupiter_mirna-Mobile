@@ -5,11 +5,46 @@
     android:viewportWidth="100"
     android:viewportHeight="100">
 
-    <!-- Isi model path yang diinginkan -->
+    <!-- Header bergelombang dengan pita warna seperti awan planet Jupiter -->
+
+    <!-- Pita paling bawah: karat -->
+    <path
+        android:fillColor="@color/jupiter_karat"
+        android:pathData="
+            M0,0
+            L100,0
+            L100,40
+            Q75,60 50,40
+            T0,40
+            Z" />
+
+    <!-- Pita tengah: oranye -->
+    <path
+        android:fillColor="@color/jupiter_oranye"
+        android:pathData="
+            M0,0
+            L100,0
+            L100,36
+            Q75,56 50,36
+            T0,36
+            Z" />
+
+    <!-- Pita tipis: pasir -->
+    <path
+        android:fillColor="@color/jupiter_pasir"
+        android:pathData="
+            M0,0
+            L100,0
+            L100,33
+            Q75,53 50,33
+            T0,33
+            Z" />
+
+    <!-- Pita atas: coklat (warna utama tema) -->
     <path
         android:fillColor="?attr/colorPrimary"
         android:pathData="
-M0,0
+            M0,0
             L100,0
             L100,30
             Q75,50 50,30

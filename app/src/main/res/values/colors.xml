@@ -5,5 +5,16 @@
     <color name="kuning">#EDE39F</color>
     <color name="amber">#FFC107</color>
     <color name="biru_langit">#00B0FF</color>
-    <color name="teks_gelap">#3E3A1F</color>
+    <color name="teks_gelap">#4A2C1A</color>
+    <color name="slide_biru">#64B5F6</color>
+    <color name="slide_hijau">#AED581</color>
+    <color name="slide_tosca">#4DB6AC</color>
+
+    <!-- Palet warna planet Jupiter (P11) -->
+    <color name="jupiter_krem">#FBF1E1</color>
+    <color name="jupiter_pasir">#EBCFA8</color>
+    <color name="jupiter_oranye">#D98A4E</color>
+    <color name="jupiter_karat">#B5552B</color>
+    <color name="jupiter_coklat">#7A4A2A</color>
+    <color name="jupiter_coklat_tua">#4A2C1A</color>
 </resources>
