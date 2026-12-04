@@ -6,16 +6,24 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
+import androidx.lifecycle.lifecycleScope                         // ★ BARU
+import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.jupiter_mirna.Home.pertemuan3.ThirdActivity
 import com.example.jupiter_mirna.Home.pertemuan_10.TenthActivity
 import com.example.jupiter_mirna.Home.pertemuan_11.EleventhActivity
 import com.example.jupiter_mirna.Home.pertemuan_4.FourthActivity
 import com.example.jupiter_mirna.Home.pertemuan_5.FifthActivity
 import com.example.jupiter_mirna.Home.pertemuan_7.SeventhActivity
+import com.example.jupiter_mirna.Home.photo.PhotoAdapter
+import com.example.jupiter_mirna.data.api.CatFactApiClient        // ★ BARU
+import com.example.jupiter_mirna.data.api.PhotoApiClient
 import com.example.jupiter_mirna.databinding.FragmentHomeBinding
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import kotlinx.coroutines.launch                                  // ★ BARU
 
 
 class HomeFragment : Fragment() {
@@ -81,7 +89,51 @@ class HomeFragment : Fragment() {
                 }
                 .show()
         }
+
+        // BARU: Pertemuan 12 - panggil Cat Fact
+        loadCatFact()
+
+        binding.btnRefresh.setOnClickListener {
+            loadCatFact()
+            // baru
+            loadPhoto()
+        }
     }
+
+    //  BARU: function loadCatFact (di dalam class, di luar onViewCreated)
+    private fun loadCatFact() {
+        viewLifecycleOwner.lifecycleScope.launch {
+            try {
+                val response = CatFactApiClient.apiService.getCatFact()
+                binding.tvCatFact.text = "\"${response.fact}\""
+            } catch (e: Exception) {
+                binding.tvCatFact.text = "Gagal mengambil fakta kucing."
+            }
+        }
+    }
+
+    private fun loadPhoto() {
+        lifecycleScope.launch {
+            try {
+                val photos = PhotoApiClient.apiService.getPhotos()
+                val adapter = PhotoAdapter(photos)
+                binding.rvGallery.adapter = adapter
+
+                /** List Tampil Vertical*/
+                //binding.rvGallery.layoutManager = LinearLayoutManager(requireContext())
+
+                /** List Tampil Horizontal */
+                //binding.rvGallery.layoutManager = LinearLayoutManager(requireContext(), LinearLayoutManager.HORIZONTAL, false)
+
+                /** List Tampil Grid */
+                binding.rvGallery.layoutManager = GridLayoutManager(requireContext(), 2)
+
+            } catch (e: Exception) {
+                Toast.makeText(requireContext(), "Gagal memuat gambar", Toast.LENGTH_SHORT).show()
+            }
+        }
+    }
+
 
     override fun onDestroyView() {
         super.onDestroyView()
